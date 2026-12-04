@@ -1,0 +1,14 @@
+# 認証情報やローカルの設定は公開リポジトリに含めない
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.sqlite
+*.sqlite3
+*.db
+__pycache__/
+.DS_Store
+Thumbs.db
